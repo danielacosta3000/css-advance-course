@@ -1,0 +1,54 @@
+body {
+    margin: 0;
+    box-sizing: border-box;
+    font-family: sans-serif;
+    background-color: #ccc;
+    height: 200vh;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+div {
+    box-sizing: border-box;
+}
+
+.crecedor {
+    height: 100vh;
+}
+
+.box {
+    background-color: #48e;
+    padding: 20px;
+    animation: fill-bar;
+    animation-fill-mode: both;
+    animation-timeline: view();
+    animation-timing-function: linear;
+    animation-range-start: cover 20%;
+    animation-range-end: cover 100%;
+}
+
+.container {
+
+}
+
+@keyframes fill-bar {
+    0% {
+        background-color: #48e;
+        width: 0;
+    }
+    100% {
+        background-color: #f33;
+        width: 100%;
+    }
+}
+
+@keyframes fill-border-box {
+    0% {
+        border-color: #48e;
+    }
+    100% {
+        border-color: #f33;
+    }
+}

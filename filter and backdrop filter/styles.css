@@ -1,0 +1,13 @@
+body {
+    margin: 0;
+    font-family: sans-serif;
+    height: 100vh;
+    display: flex;
+}
+
+.box {
+    background-color: #000;
+    margin: auto;
+    padding: 20px 50px;
+    filter: drop-shadow(0 0 15px #000);
+}

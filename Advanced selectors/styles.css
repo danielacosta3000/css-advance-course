@@ -1,0 +1,50 @@
+
+/*This is to give an style to each image with the attribute src writing the specific name of the image */
+img[src="4.png"] {
+    width: 100%;
+}
+
+/*Thi is to give an style to everything files with the .png extension*/
+img[src$="png"] {
+    width: 100%;
+}
+
+/*Thi is to give an style to everything files that start with any name on this case "4" don't care the final name of the file*/
+img[src^="4"] {
+    width: 100%;
+}
+
+/*This is to give style to tags that are into another specific tag*/
+ul li {
+    color: #666;
+}
+
+/*This to give direct an style to a son that is into the tag, on this case is not running because don'ty exist any strong son into any ul*/
+ul > strong {
+    color: brown;
+}
+
+li > em {
+    color: brown;
+}
+
+/*Adyacent Selector; this selector give style to any tag that is after of each tag that we decided, it's depend of the order*/
+h1 + p + p {
+    color: blue;
+}
+
+h1 + p {
+    color: #444;
+}
+
+/*This way apply the same style to every brothers in general don't care the order*/
+h1 ~ p {
+    color: none;
+}
+
+/*This is to give the same style to many tags at the same time*/
+
+h1, p {
+    color: none;
+}
+

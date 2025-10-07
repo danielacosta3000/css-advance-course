@@ -1,0 +1,39 @@
+body {
+    margin: 0;
+    font-family: sans-serif;
+    color: #ccc;
+}
+
+div, body {
+    box-sizing: border-box;
+}
+
+.flexbox {
+    display: flex;
+    flex-flow: row wrap;
+    margin: 20px;
+    align-items: center;
+    border: 2px solid #000;
+    height: 300px;
+}
+
+.flex-item {
+    background-color: #911;
+    color: #fff;
+    font-size: 40px;
+    text-align: center;
+    flex: 1 1 100px;
+}
+
+.flex-item:first-child {
+    background-color: #b47;
+}
+
+.flex-item:last-child {
+    background-color: #333;
+    align-self: stretch;
+}
+
+.item-5 {
+    align-self: stretch;
+}
